@@ -53,7 +53,18 @@ public class StewBowlItem extends Item {
             ListTag list = tag.getList("Ingredients", Tag.TAG_STRING);
             if (!list.isEmpty()) {
                 List<String> names = new ArrayList<>();
-                for (int i = 0; i  tooltip, TooltipFlag flag) {
+                for (int i = 0; i < list.size(); i++) {
+                    Item ingItem = BuiltInRegistries.ITEM.get(new ResourceLocation(list.getString(i)));
+                    names.add(ingItem.getDescription().getString());
+                }
+                return Component.literal(String.join(", ", names));
+            }
+        }
+        return super.getName(stack);
+    }
+
+    @Override
+    public void appendHoverText(ItemStack stack, @Nullable Level level, List<Component> tooltip, TooltipFlag flag) {
         CompoundTag tag = stack.getTag();
         if (tag != null) {
             int nutrition = tag.getInt("Nutrition");
