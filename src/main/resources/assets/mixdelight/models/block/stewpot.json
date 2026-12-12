@@ -1,6 +1,9 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/orientable",
   "textures": {
-    "all": "minecraft:block/cauldron_side"
+    "top": "mixdelight:block/stewpot_top",
+    "bottom": "mixdelight:block/stewpot_bottom",
+    "front": "mixdelight:block/stewpot_front",
+    "side": "mixdelight:block/stewpot_side"
   }
 }
