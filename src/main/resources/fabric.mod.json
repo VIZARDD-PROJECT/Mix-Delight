@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mixdelight",
+  "version": "${version}",
+  "name": "Mix-Delight",
+  "description": "Свободная варка супов мечты с динамическими свойствами и смешиванием блюд в котелке.",
+  "authors": [
+    "vizardd"
+  ],
+  "license": "MIT",
+  "icon": "assets/mixdelight/textures/block/stewpot_front.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "vizardd.mixdelight.MixDelight"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
