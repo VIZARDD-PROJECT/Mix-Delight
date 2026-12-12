@@ -1,5 +1,8 @@
 {
   "variants": {
-    "": { "model": "mixdelight:block/stewpot" }
+    "facing=north": { "model": "mixdelight:block/stewpot" },
+    "facing=east": { "model": "mixdelight:block/stewpot", "y": 90 },
+    "facing=south": { "model": "mixdelight:block/stewpot", "y": 180 },
+    "facing=west": { "model": "mixdelight:block/stewpot", "y": 270 }
   }
 }
