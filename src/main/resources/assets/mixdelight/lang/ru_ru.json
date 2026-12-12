@@ -1,5 +1,3 @@
 {
-  "block.mixdelight.stewpot": "Кастрюля",
-  "item.mixdelight.stew_bowl": "Сборное блюдо",
-  "item.mixdelight.stew_bowl.dynamic": "Блюдо из %s"
+  "block.mixdelight.stewpot": "Кастрюля"
 }
